@@ -2,7 +2,7 @@
 
 Quantitative Finance & Operations Research student focused on **financial modeling, corporate valuation, combinatorial optimization, and applied machine learning**.
 
-Currently pursuing a **B.Sc. in Operational Research at the University of Delhi** alongside a **BS in Artificial Intelligence & Data Science at IIT Jodhpur** — combining optimization theory and stochastic modeling with quantitative data analysis to dissect business models, capital efficiency, and market dynamics.
+Currently pursuing a **Currently studying **Operational Research at the University of Delhi** alongside a **BS in Artificial Intelligence & Data Science at IIT Jodhpur** — combining optimization theory and stochastic modeling with quantitative data analysis to dissect business models, capital efficiency, and market dynamics.** — combining optimization theory and stochastic modeling with quantitative data analysis to dissect business models, capital efficiency, and market dynamics.
 
 Open to conversations across **Investment Banking, Global Corporate Strategy, Equity Research, and Quantitative Finance**.
 
