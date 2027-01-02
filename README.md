@@ -1,6 +1,6 @@
 # Yuvraj Dutt
 
-Undergraduate in Operations Research at the University of Delhi. Online BSc in Artificial Intelligence & Data Science at IIT Jodhpur, expected 2029.
+Undergraduate in Operations Research at the University of Delhi. .
 
 Focus: quantitative finance, financial modelling, and low-latency systems. Regular Codeforces competitor in C++.
 
