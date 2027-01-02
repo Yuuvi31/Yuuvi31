@@ -4,7 +4,7 @@ Undergraduate in Operations Research at the University of Delhi. .
 
 Focus: quantitative finance, financial modelling, and low-latency systems. Regular Codeforces competitor in C++.
 
-Founding Halcy Labs, an early-stage engineering, design, and R&D consultancy for students, MSMEs, and individual clients.
+Founding Calder Solutions , an early-stage engineering, design, and R&D consultancy for students, MSMEs, and individual clients.
 
 ## Current work
 
